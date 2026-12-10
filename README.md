@@ -118,23 +118,6 @@ Download the ZIP file and extract it before importing the SQL database into MySQ
 | Q13 | Customers Who Never Reviewed | LEFT JOIN |
 | Q14 | Peak Order Month | DATE Functions, GROUP BY |
 
-## Project Structure
-
-```text
-Amazon-Brazil-Ecommerce-SQL-Analysis/
-│
-├── SQL_Queries/
-│   └── Amazon_Analysis.sql
-│
-├── Screenshots/
-│   ├── ER_Diagram.png
-│   └── Query_Results/
-│
-├── Presentation/
-│   └── Amazon_SQL_Analysis.pptx
-│
-└── README.md
-```
 
 ## Expected Business Outcomes
 
